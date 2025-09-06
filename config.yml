@@ -1,0 +1,8 @@
+path_raw: "/mnt/data0/BasicData/StockDB/FundDB/raw"
+path_L2_ori: "/mnt/public_shared_files/OfflineReaderTestData"
+path_offline_save: "/mnt/data0/BasicData/StockDB/QPData/L2/kline_3s"
+path_factor_save: "/mnt/data0/BasicData/StockDB/QPData/L2/base_factor"
+
+mode: "offline"
+offline_sleep_sec: 5
+save_kline_data: false # 1 on /0 off
